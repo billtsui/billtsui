@@ -1,7 +1,7 @@
 <!-- ![](assets/Bottom_up.svg) -->
 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,40:1D4ED8,100:7C3AED&height=250&section=header&text=Welcome%20to%20my%20profile!&fontSize=44&fontColor=FFFFFF&fontAlignY=37&descAlignY=61&descSize=16" width="100%" alt="Bill Tsui — Deep Learning, Computer Vision, and AI Research" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,40:1D4ED8,100:7C3AED&height=250&section=header&text=Welcome%20to%20my%20profile!&fontSize=44&fontColor=FFFFFF&fontAlignY=37&descAlignY=61&descSize=16" width="100%" alt="Bill Tsui — Backend Software Engineer | C#, .NET & Systems Programming" />
 
 <!--my-ticker-->    
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&width=800&size=30&lines=Hi+there+👋,+I+am+Bill+Tsui.;Over+10+years+of+programming+experience;)](https://git.io/typing-svg)
@@ -42,7 +42,7 @@
     <td>
       <img valign="middle" src="https://custom-icon-badges.demolab.com/badge/C%23_12-%23512BD4.svg?logo=cshrp"/>
       <img valign="middle" src="https://img.shields.io/badge/C_11-00599C?logo=c&logoColor=fff"/>
-      <img valign="middle" src="https://img.shields.io/badge/X86--64_Assembly-0000?&logo=assemblyscript"/>
+      <img valign="middle" src="https://img.shields.io/badge/X86--64_Assembly-000000?&logo=assemblyscript"/>
     </td>
   </tr>
   <tr>
@@ -125,8 +125,22 @@
 
 ### 📈 Statistics
 
- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog" />
+ <!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog" /> -->
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=github&animation=sequence&duration=3&name=Bill+Tsui)
+ <p align="center">
+  <!-- 第一行：连续贡献 + 最常用语言（双列并排） -->
+  <img height="165" src="https://streak-stats.demolab.com?user=billtsui&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog&theme=tokyonight&hide_border=true" />
+</p>
+
+ <p align="center">
+  <!-- 第二行：账号综合概览 + 东八区编码时段（同系列风格） -->
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=tokyonight&name=Bill+Tsui" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=billtsui&theme=tokyonight&utcOffset=8" />
+</p>
+
+<!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=github&animation=sequence&duration=3&name=Bill+Tsui) -->
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:111827&height=120&section=footer" width="100%" alt="" />
+
