@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 72" width="100%">
+  <style>
+    .book {
+      font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      fill: #1F2328;
+    }
+    @media (prefers-color-scheme: dark) {
+      .book { fill: #E6EDF3; }
+    }
+  </style>
+  <text x="0"   y="24" class="book">✅  Essential C# 12.0 (8th Edition)</text>
+  <text x="425" y="24" class="book">✅  Pro C# 10 with .NET 6 (11th Edition)</text>
+  <text x="0"   y="56" class="book">✅  Pro .NET Memory Management (2nd Edition)</text>
+  <text x="425" y="56" class="book">✅  Entity Framework Core in Action (2nd Edition)</text>
+</svg>

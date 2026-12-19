@@ -24,11 +24,8 @@
 
 
 ### 📖 Read books
-✅ **Essential C# 12.0 (8th Edition)** <br/>
-✅ **Pro C# 10 with .NET 6 (11th Edition)** <br/>
-✅ **Pro .NET Memory Management (2nd Edition)** <br/>
-✅ **Entity Framework Core in Action (2nd Edition)** <br/>
-</br>
+<img src="assets/books.svg" width="100%" alt="Read books" />
+<br/>
 
 ### 🖥 Skills
 
