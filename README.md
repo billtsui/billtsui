@@ -51,7 +51,7 @@
       <img valign="middle" src="https://img.shields.io/badge/.NET_8-512BD4?logo=dotnet"/>
       <img valign="middle" src="https://img.shields.io/badge/EF_Core-512BD4?logo=.Net"/>
       <img valign="middle" src="https://img.shields.io/badge/Dapper-512BD4?logo=.Net"/>
-      <img valign="middle" src="https://img.shields.io/badge/WPF-512BD4?logo=.Net"/>
+      <!-- <img valign="middle" src="https://img.shields.io/badge/WPF-512BD4?logo=.Net"/> -->
       <img valign="middle" src="https://img.shields.io/badge/Avalonia-512BD4?logo=.Net"/>
       <img valign="middle" src="https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=.Net"/>
       <img valign="middle" src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?logo=.Net"/>
