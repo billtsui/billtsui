@@ -9,7 +9,7 @@
 
 <p align="center"> <a href="https://discord.com/users/bi4aas"><img alt="Discord" src="https://img.shields.io/discord/143867839282020352?link=https%3A%2F%2Fdiscord.com%2Fusers%2Fbi4aas" alt="Discord" /></a>
 <img src="https://vbr.nathanchung.dev/badge?page_id=bill.k.tsui&color=00cf00&logo=github">
-<a href="https://wakatime.com/@d9af2a8c-1237-4f37-b2d9-654d9dffc27c"><img src="https://wakatime.com/badge/user/d9af2a8c-1237-4f37-b2d9-654d9dffc27c.svg" /></a>
+<a href="https://wakatime.com/@d9af2a8c-1237-4f37-b2d9-654d9dffc27c"><img src="https://wakatime.com/badge/user/d9af2a8c-1237-4f37-b2d9-654d9dffc27c.svg" /> </a>
 </p>
 
 
@@ -129,11 +129,10 @@
 </p>
 
 <p align="center">
-  <!-- 第二行：66% + 32% = 98% -->
-  <img width="66%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=tokyonight&name=Bill+Tsui" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=billtsui&theme=tokyonight&utcOffset=8" />
+  <!-- 第二行：57% + 41% = 98% -->
+  <img width="57%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=tokyonight&name=Bill+Tsui" />
+  <a href="https://leetcode.com/u/billktsui/"><img width="41%" src="https://leetcard.jacoblin.cool/billktsui?theme=catppuccinMocha&font=JetBrains%20Mono" /></a>
 </p>
-<!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=github&animation=sequence&duration=3&name=Bill+Tsui) -->
 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:111827&height=120&section=footer" width="100%" alt="" />
