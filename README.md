@@ -125,20 +125,17 @@
 
 ### 📈 Statistics
 
- <!-- <img src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog" /> -->
-
- <p align="center">
-  <!-- 第一行：连续贡献 + 最常用语言（双列并排） -->
-  <img height="165" src="https://streak-stats.demolab.com?user=billtsui&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <!-- 第一行：53% + 45% = 98% -->
+  <img width="53%" src="https://streak-stats.demolab.com?user=billtsui&theme=tokyonight&hide_border=true" />
+  <img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog&theme=tokyonight&hide_border=true" />
 </p>
 
- <p align="center">
-  <!-- 第二行：账号综合概览 + 东八区编码时段（同系列风格） -->
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=tokyonight&name=Bill+Tsui" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=billtsui&theme=tokyonight&utcOffset=8" />
+<p align="center">
+  <!-- 第二行：66% + 32% = 98% -->
+  <img width="66%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=tokyonight&name=Bill+Tsui" />
+  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=billtsui&theme=tokyonight&utcOffset=8" />
 </p>
-
 <!-- ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=billtsui&theme=github&animation=sequence&duration=3&name=Bill+Tsui) -->
 
 
