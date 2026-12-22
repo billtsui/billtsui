@@ -120,9 +120,9 @@
 ### 📈 Statistics
 
 <p align="center">
-  <!-- 第一行：53% + 45% = 98% -->
-  <img width="53%" src="https://streak-stats.demolab.com?user=billtsui&theme=tokyonight&hide_border=true" />
-  <img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=8&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog&theme=tokyonight&hide_border=true" />
+  <!-- 第一行：57% + 41% = 98%（宽高比与第二行一致：3.5 & 2.5） -->
+  <img width="57%" src="https://streak-stats.demolab.com?user=billtsui&theme=tokyonight&hide_border=true&card_width=595&card_height=170" />
+  <img width="41%" src="https://github-stats-extended.vercel.app/api/top-langs?username=billtsui&layout=compact&langs_count=6&role=OWNER&hide=sql,css&exclude_repo=billtsui.github.io,Mosfet.Blog&theme=tokyonight&hide_border=true&card_width=413" />
 </p>
 
 <p align="center">
